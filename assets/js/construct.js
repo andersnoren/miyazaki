@@ -709,7 +709,8 @@ miyazaki.loadMore = {
 			type: 'post',
 			data: {
 				action: 'miyazaki_ajax_load_more',
-				json_data: json_query_args
+				json_data: json_query_args,
+				nonce: miyazaki_ajax_load_more.nonce
 			},
 			success: function( result ) {
 

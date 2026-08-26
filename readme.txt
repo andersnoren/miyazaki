@@ -40,17 +40,29 @@ Source: https://fonts.google.com/specimen/Teko
 Custom Made Icons and Fallback Image
 License: GPLv2, https://www.gnu.org/licenses/gpl-2.0.html
 
-Images in screenshot.png from Pixabay
+Images in screenshot.png from P ixabay
+NOTE: These assets were added while the site still featured a CC0 license, back in 2018. They are in the public domain.
 License: Creative Commons Zero (CC0), https://creativecommons.org/publicdomain/zero/1.0/
-Source: https://www.pixabay.com/
 Images (top left to bottom right):
-- Polygon Rabbit: https://pixabay.com/sv/små-poly-djur-vektor-konst-polygon-3350170/
+- Polygon Rabbit: https://pix abay.com/sv/små-poly-djur-vektor-konst-polygon-3350170/
 - Polygon Owl: https://www.pexels.com/photo/architecture-building-cars-pavement-169572/
-- Polygon Deer: https://pixabay.com/sv/hjort-polygoner-konst-design-natur-3275594/
-- Polygon Dog: https://pixabay.com/sv/hund-illustration-bakgrund-porträtt-3275593/
+- Polygon Deer: https://p ixabay.com/sv/hjort-polygoner-konst-design-natur-3275594/
+- Polygon Dog: https://p ixabay.com/sv/hund-illustration-bakgrund-porträtt-3275593/
 
 
 == Changelog ==
+
+Version 2.2.2 (2026-08-26)
+-------------------------
+- Fixed incorrect automated check notice for non-GPL assets.
+
+Version 2.2.1 (2026-08-26)
+-------------------------
+- Bumped "Tested up to" to 7.1.
+- Security: Fixed a broken access control vulnerability in the AJAX "load more" handler that could allow unauthenticated users to query and expose non-public content on archive pages.
+- Security: Added nonce verification to the AJAX load more request to prevent forged cross-site requests to the endpoint.
+- NEW: The lazy loading pagination is now limited to a whitelisted set of supported post types. It default to `post`, `page`, `product`, `jetpack-portfolio`, and `any` (search). It can be extended by hooking into the `miyazaki_allowed_post_types_for_lazy_loading` filter.
+- Improved the styling of the links pagination.
 
 Version 2.2 (2022-10-05)
 -------------------------
