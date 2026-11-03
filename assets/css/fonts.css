@@ -3,7 +3,7 @@
 	font-weight: 400;
 	font-style: normal;
 	font-display: swap;
-	src: url( ../fonts/charis-sil-v1-vietnamese_latin-ext_latin_cyrillic-ext_cyrillic-regular.woff2 );
+	src: url( ../fonts/charis-sil-latin-regular.woff2 );
 }
 
 @font-face {
@@ -11,7 +11,7 @@
 	font-style: italic;
 	font-weight: 400;
 	font-display: swap;
-	src: url( ../fonts/charis-sil-v1-vietnamese_latin-ext_latin_cyrillic-ext_cyrillic-italic.woff2 );
+	src: url( ../fonts/charis-sil-latin-italic.woff2 );
 }
 
 @font-face {
@@ -19,7 +19,7 @@
 	font-style: normal;
 	font-weight: 700;
 	font-display: swap;
-	src: url( ../fonts/charis-sil-v1-vietnamese_latin-ext_latin_cyrillic-ext_cyrillic-700.woff2 );
+	src: url( ../fonts/charis-sil-latin-700.woff2 );
 }
 
 @font-face {
@@ -27,37 +27,13 @@
 	font-style: italic;
 	font-weight: 700;
 	font-display: swap;
-	src: url( ../fonts/charis-sil-v1-vietnamese_latin-ext_latin_cyrillic-ext_cyrillic-700italic.woff2 );
-}
-
-@font-face {
-	font-family: 'Teko';
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
-	src: url( ../fonts/teko-v15-latin-regular.woff2 );
+	src: url( ../fonts/charis-sil-latin-700italic.woff2 );
 }
 
 @font-face {
 	font-family: 'Teko';
 	font-style: normal;
-	font-weight: 500;
+	font-weight: 300 700;
 	font-display: swap;
-	src: url( ../fonts/teko-v15-latin-500.woff2 );
-}
-
-@font-face {
-	font-family: 'Teko';
-	font-style: normal;
-	font-weight: 600;
-	font-display: swap;
-	src: url( ../fonts/teko-v15-latin-600.woff2 );
-}
-
-@font-face {
-	font-family: 'Teko';
-	font-style: normal;
-	font-weight: 700;
-	font-display: swap;
-	src: url( ../fonts/teko-v15-latin-700.woff2 );
+	src: url( ../fonts/teko-variable.woff2 ) format('woff2');
 }

@@ -3,10 +3,17 @@ Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Requires at least: 4.5
 Requires PHP: 5.4
-Tested up to: 6.0
+Tested up to: 7.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A stylish, contrast heavy theme for blogs, portfolios and magazines.
+
+
+== Description ==
+
+Miyazaki is a stylish, contrast heavy WordPress theme for blogs, portfolios and magazines. It features a masonry grid on the archive pages, a striking design, Block Editor/Gutenberg support, infinite scroll loading that can be set to load more posts on button click or when the visitor reaches the bottom of the page, threee widget areas in the footer, settings for what post meta to display on archive pages and on single posts, custom logo support, a search overlay that can be accessed from any page, and much more. Demo: https://miyazaki.andersnoren.se
 
 
 == Installation ==
@@ -27,6 +34,21 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 5. Select the type you want to use, and click the blue "Publish" button to save your changes.
 
 
+== Frequently Asked Questions ==
+
+= Where can I get support? =
+Post your question in the Miyazaki support forum on WordPress.org: https://wordpress.org/support/theme/miyazaki/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Miyazaki GitHub repository: https://github.com/andersnoren/miyazaki
+
+
+== Copyright ==
+
+Miyazaki WordPress Theme, Copyright 2018-2026 Anders Norén
+Miyazaki is distributed under the terms of the GNU GPL.
+
+
 == Licenses ==
 
 Charis SIL font
@@ -40,7 +62,7 @@ Source: https://fonts.google.com/specimen/Teko
 Custom Made Icons and Fallback Image
 License: GPLv2, https://www.gnu.org/licenses/gpl-2.0.html
 
-Images in screenshot.png from P ixabay
+Images in screenshot.jpg from P ixabay
 NOTE: These assets were added while the site still featured a CC0 license, back in 2018. They are in the public domain.
 License: Creative Commons Zero (CC0), https://creativecommons.org/publicdomain/zero/1.0/
 Images (top left to bottom right):
@@ -51,6 +73,19 @@ Images (top left to bottom right):
 
 
 == Changelog ==
+
+Version 2.3 (2026-11-03)
+-------------------------
+- Updated "Tested up to" in readme.txt to 7.1, to match style.css.
+- Added a visible focus style to the menu and search toggles.
+- Switched to the variable version of Teko, which replaces four font files with one smaller one.
+- Trimmed the Charis SIL font files to Latin characters (including Latin Extended and Vietnamese), reducing their total size from 825 KB to 309 KB. Cyrillic characters are no longer included, and are displayed in a fallback font.
+- Replaced deprecated jQuery methods (.keyup(), .resize() and .focus()) with .on() and .trigger().
+- Fixed the block editor styles not loading in the iframed editor.
+- Fixed the paths to the classic editor styles.
+- Updated the demo URL in README.md.
+- Added the Requires at least header to style.css.
+- Added Description, FAQ, Copyright and Upgrade Notice sections to the readme.
 
 Version 2.2.2 (2026-08-26)
 -------------------------
@@ -189,3 +224,9 @@ Version 1.01 (2018-12-23)
 Version 1.00 (2018-12-23)
 -------------------------
 - Initial version
+
+
+== Upgrade Notice ==
+
+= 2.3 =
+The Charis SIL font files now only include Latin characters (including Latin Extended and Vietnamese), which cuts them from 825 KB to 309 KB. Cyrillic text is now displayed in a fallback font. Also fixes the block editor styles in the iframed editor, and improves keyboard accessibility.

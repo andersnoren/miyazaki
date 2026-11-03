@@ -103,7 +103,7 @@ miyazaki.toggles = {
 				var $focusElement = $( $toggle.data( 'set-focus' ) );
 
 				if ( $focusElement.length ) {
-					$focusElement.focus();
+					$focusElement.trigger( 'focus' );
 				}
 			}
 
@@ -183,7 +183,7 @@ miyazaki.coverModals = {
 
 	closeSearchOnEscape: function() {
 
-		$( document ).keyup( function( e ) {
+		$( document ).on( 'keyup', function( e ) {
 			if ( e.keyCode == 27 && $( '.search-overlay' ).hasClass( 'active' ) ) {
 				$( '.search-toggle' ).trigger( 'click' );
 			}
@@ -372,7 +372,7 @@ miyazaki.intrinsicRatioEmbeds = {
 
 		resizeVideo( vidSelector );
 
-		$( window ).resize( function() {
+		$( window ).on( 'resize', function() {
 			resizeVideo( vidSelector );
 		} );
 

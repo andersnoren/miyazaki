@@ -25,4 +25,4 @@ Do you want to support the continued development of Miyazaki? You can send me a 
 
 ## Resources
 - [About Miyazaki](https://andersnoren.se/teman/miyazaki-wordpress-theme/)
-- [Miyazaki demo site](https://andersnoren.se/themes/miyazaki/)
+- [Miyazaki demo site](https://miyazaki.andersnoren.se)
